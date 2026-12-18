@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SlugFlow — FPS Roguelite Solo | Ethan Lalienne</title>
+    <link rel="icon" href="../assets/images/favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../assets/images/favicon-32.png">
+    <link rel="apple-touch-icon" href="../assets/images/favicon-180.png">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;700;800&display=swap" rel="stylesheet">
+    <script>(function(){try{const t=localStorage.getItem('theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="../index.html" class="nav-logo">ETHAN<span class="logo-dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="../index.html#about" class="nav-link">À propos</a></li>
+                <li><a href="../index.html#projects" class="nav-link">Projets</a></li>
+                <li><a href="../index.html#gamedev" class="nav-link active">Game Dev</a></li>
+                <li><a href="../index.html#blog" class="nav-link">Blog</a></li>
+                <li><a href="../index.html#stage" class="nav-link">Stage</a></li>
+                <li><a href="../index.html#resources" class="nav-link">Ressources</a></li>
+                <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="theme-btn" id="themeBtn" aria-label="Changer le thème"><span>◐</span></button>
+                <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+            </div>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="../index.html#about" class="mob-link">À propos</a>
+            <a href="../index.html#projects" class="mob-link">Projets</a>
+            <a href="../index.html#gamedev" class="mob-link">Game Dev</a>
+            <a href="../index.html#blog" class="mob-link">Blog</a>
+            <a href="../index.html#stage" class="mob-link">Stage</a>
+            <a href="../index.html#resources" class="mob-link">Ressources</a>
+            <a href="../index.html#contact" class="mob-link">Contact</a>
+        </div>
+    </nav>
+
+    <div class="page-content">
+        <div class="page-header container">
+            <div class="breadcrumb"><a href="../index.html">Accueil</a><span>›</span><a href="../index.html#gamedev">Game Dev</a><span>›</span><span>SlugFlow</span></div>
+            <div class="section-label">Game Dev — Projet phare · En cours</div>
+            <h1 class="page-title">SlugFlow — FPS Roguelite Solo</h1>
+            <p class="page-subtitle">Mon projet Game Dev principal sous Unity 6, C# &amp; URP — partagé sous le nom <strong>Vaelen Games</strong>.</p>
+            <div class="page-meta">
+                <span class="meta-chip"><strong>2026 · En cours</strong></span>
+                <span class="meta-chip"><strong>Vaelen Games</strong></span>
+                <span class="meta-chip"><strong>Développement actif</strong></span>
+            </div>
+            <div class="tech-pills">
+                <span class="tech-pill">Unity 6</span>
+                <span class="tech-pill">C#</span>
+                <span class="tech-pill">URP</span>
+                <span class="tech-pill">New Input System</span>
+                <span class="tech-pill">FPS Roguelite</span>
+            </div>
+        </div>
+
+        <div class="page-body">
+            <main class="page-main">
+                <h2>Le concept &amp; mon parcours sur le projet</h2>
+                <p>
+                    <strong>SlugFlow</strong> est un <strong>FPS roguelite solo</strong> que je développe sur mon temps libre sous <strong>Unity 6</strong> (URP, New Input System). L'objectif est simple : un gameplay nerveux, fluide et réactif où chaque action garde du momentum.
+                </p>
+                <p>
+                    Je me suis formé avec <strong>Unity Learn</strong>, des <strong>tutos Unity FR</strong>, et surtout <strong>sur le terrain</strong> : en publiant régulièrement mes avancées sur mon compte Instagram <a href="https://www.instagram.com/vaelengames/" target="_blank">@vaelengames</a> (<strong>Vaelen Games</strong>), j'ai pu échanger avec d'autres game devs, des designers et des joueurs pour itérer sur le feeling, la lisibilité et les mécaniques.
+                </p>
+
+                <h2>Aperçu vidéo (Devlog)</h2>
+                <div style="margin: 1.5rem 0; display: flex; justify-content: center;">
+                    <iframe
+                        src="https://www.instagram.com/p/Df70em6iXrm/embed"
+                        width="400"
+                        height="520"
+                        frameborder="0"
+                        scrolling="no"
+                        allowtransparency="true"
+                        allow="encrypted-media"
+                        style="border-radius: 12px; max-width: 100%; background: var(--surface, #14141f);"
+                        title="Devlog SlugFlow — Vaelen Games">
+                    </iframe>
+                </div>
+
+                <h2>État actuel du développement</h2>
+                <ul>
+                    <li><strong>Mouvement &amp; feeling (flow) :</strong> base solide déjà en place (déplacements, réactivité, sensations de contrôle).</li>
+                    <li><strong>Système d'armes &amp; combat :</strong> base solide sur le tir, le feedback visuel/sonore (juice/VFX) et les sensations d'impact.</li>
+                    <li><strong>UI / HUD &amp; menus :</strong> socle fonctionnel en place pour l'interface en jeu et la navigation.</li>
+                    <li><strong>Prochaines étapes :</strong> développement de l'<strong>IA ennemie</strong> (comportements, vagues/arènes) et mise en place d'<strong>outils éditeur C# modulaires</strong> pour accélérer la production.</li>
+                </ul>
+            </main>
+
+            <aside class="page-sidebar">
+                <div class="sidebar-card">
+                    <h3>Suivre le devlog</h3>
+                    <p style="font-size: 0.9rem; opacity: 0.85; margin-bottom: 1rem;">
+                        Retrouve les vidéos, tests de feeling et avancées de SlugFlow sur mon compte dédié :
+                    </p>
+                    <a href="https://www.instagram.com/vaelengames/" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; display: block;">
+                        @vaelengames (Instagram)
+                    </a>
+                </div>
+                <div class="sidebar-card">
+                    <h3>Stack technique</h3>
+                    <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.9rem;">
+                        <li>• <strong>Moteur :</strong> Unity 6</li>
+                        <li>• <strong>Langage :</strong> C#</li>
+                        <li>• <strong>Rendu :</strong> Universal Render Pipeline (URP)</li>
+                        <li>• <strong>Contrôles :</strong> New Input System</li>
+                    </ul>
+                </div>
+                <div class="sidebar-card">
+                    <a href="../index.html#gamedev" class="btn btn-outline" style="width: 100%; text-align: center; display: block;">
+                        ← Retour à la section Game Dev
+                    </a>
+                </div>
+            </aside>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <p class="footer-brand">ETHAN<span class="logo-dot">.</span></p>
+            <p class="footer-copy">&copy; 2023–2026 Ethan Lalienne · Portfolio</p>
+            <a href="#navbar" class="back-top">↑ Haut de page</a>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>

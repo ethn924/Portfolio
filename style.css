@@ -1592,3 +1592,23 @@ body { animation: fadeIn 0.3s ease both; }
         transition-duration: 0.01ms !important;
     }
 }
+
+
+/* ══ GAME DEV SECTION (SIDE PASSION) ══ */
+.gamedev-section {
+  position: relative;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.gamedev-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+
+.project-card.gamedev-featured {
+  border-color: rgba(var(--accent-rgb, 124, 92, 255), 0.45);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.14);
+}
