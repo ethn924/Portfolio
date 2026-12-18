@@ -44,9 +44,9 @@
             <ul class="nav-links">
                 <li><a href="../index.html#about" class="nav-link">À propos</a></li>
                 <li><a href="../index.html#projects" class="nav-link">Projets</a></li>
+                <li><a href="../index.html#gamedev" class="nav-link">Game Dev</a></li>
                 <li><a href="../index.html#blog" class="nav-link active">Blog</a></li>
                 <li><a href="../index.html#stage" class="nav-link">Stage</a></li>
-                <li><a href="../index.html#resources" class="nav-link">Ressources</a></li>
                 <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
             </ul>
             <div class="nav-actions">
@@ -57,9 +57,9 @@
         <div class="mobile-menu" id="mobileMenu">
             <a href="../index.html#about" class="mob-link">À propos</a>
             <a href="../index.html#projects" class="mob-link">Projets</a>
+            <a href="../index.html#gamedev" class="mob-link">Game Dev</a>
             <a href="../index.html#blog" class="mob-link">Blog</a>
             <a href="../index.html#stage" class="mob-link">Stage</a>
-            <a href="../index.html#resources" class="mob-link">Ressources</a>
             <a href="../index.html#contact" class="mob-link">Contact</a>
         </div>
     </nav>
@@ -74,9 +74,9 @@
             <span class="blog-cat cat-tutoriel" style="display:inline-block;margin-bottom:1rem">Tutoriel</span>
             <h1 class="page-title">Introduction à la Programmation Orientée Objet en Java</h1>
             <div class="page-meta">
-                <span class="meta-chip">📅 <strong>15 décembre 2024</strong></span>
-                <span class="meta-chip">⏱ <strong>18 min de lecture</strong></span>
-                <span class="meta-chip">✍ <strong>Ethan Lalienne</strong></span>
+                <span class="meta-chip"><strong>15 décembre 2024</strong></span>
+                <span class="meta-chip">⏱ <strong>4 min de lecture</strong></span>
+                <span class="meta-chip"><strong>Ethan Lalienne</strong></span>
             </div>
             <div class="tech-pills">
                 <span class="tech-pill">Java</span><span class="tech-pill">POO</span><span class="tech-pill">Classes</span><span class="tech-pill">Héritage</span><span class="tech-pill">Polymorphisme</span>
@@ -92,15 +92,15 @@
                 <h2>Pourquoi la POO ?</h2>
                 <p>Imaginez que vous construisez un jeu vidéo avec du code procédural classique. Très vite, votre code devient un enchevêtrement de variables globales et de fonctions difficiles à maintenir. La POO résout ce problème en regroupant les données et les comportements dans des <strong>classes</strong>.</p>
                 <div class="concept-grid">
-                    <div class="concept-card"><h4>🧩 Modularité</h4><p>Divisez votre code en modules indépendants, faciles à tester individuellement.</p></div>
-                    <div class="concept-card"><h4>♻️ Réutilisabilité</h4><p>Une classe bien écrite peut être réutilisée dans plusieurs projets sans réécriture.</p></div>
-                    <div class="concept-card"><h4>🔒 Maintenabilité</h4><p>Modifiez une classe sans casser le reste du code — les changements sont isolés.</p></div>
-                    <div class="concept-card"><h4>👥 Collaboration</h4><p>Plusieurs développeurs peuvent travailler sur des classes différentes sans conflit.</p></div>
+                    <div class="concept-card"><h4>Modularité</h4><p>Divisez votre code en modules indépendants, faciles à tester individuellement.</p></div>
+                    <div class="concept-card"><h4>Réutilisabilité</h4><p>Une classe bien écrite peut être réutilisée dans plusieurs projets sans réécriture.</p></div>
+                    <div class="concept-card"><h4>Maintenabilité</h4><p>Modifiez une classe sans casser le reste du code — les changements sont isolés.</p></div>
+                    <div class="concept-card"><h4>Collaboration</h4><p>Plusieurs développeurs peuvent travailler sur des classes différentes sans conflit.</p></div>
                 </div>
             </div>
 
             <div class="article-section">
-                <h2>1️⃣ Les Classes et les Objets</h2>
+                <h2>Les Classes et les Objets</h2>
                 <p>Une <strong>classe</strong> est un modèle (blueprint), un <strong>objet</strong> est une instance de cette classe. Comme un plan d'architecte (classe) et une maison construite (objet).</p>
                 <p>Exemple concret — imaginez un jeu vidéo :</p>
                 <div class="code-block"><pre><span class="kw">public class</span> <span class="cl">Personnage</span> {
@@ -114,7 +114,7 @@
         System.out.println(nom + <span class="st">" attaque !"</span>);
     }
 
-    <span class="kw">void</span> prendresDegats(<span class="kw">int</span> degats) {
+    <span class="kw">void</span> prendreDegats(<span class="kw">int</span> degats) {
         pointsVie -= degats;
         System.out.println(nom + <span class="st">" perd "</span> + degats + <span class="st">" PV"</span>);
     }
@@ -128,7 +128,7 @@ hero.attaquer(); <span class="cm">// Affiche : Link attaque !</span></pre></div>
             </div>
 
             <div class="article-section">
-                <h2>2️⃣ L'Encapsulation</h2>
+                <h2>L'Encapsulation</h2>
                 <p>L'encapsulation signifie <strong>cacher les détails internes</strong> d'une classe. C'est comme une boîte noire : vous savez ce qu'elle fait, mais pas comment à l'intérieur.</p>
                 <p>Exemple : un compte bancaire. Vous ne voulez pas que quelqu'un puisse modifier directement votre solde. Il doit passer par des méthodes sécurisées.</p>
                 <div class="code-block"><pre><span class="kw">public class</span> <span class="cl">CompteBancaire</span> {
@@ -160,7 +160,7 @@ hero.attaquer(); <span class="cm">// Affiche : Link attaque !</span></pre></div>
             </div>
 
             <div class="article-section">
-                <h2>3️⃣ L'Héritage</h2>
+                <h2>L'Héritage</h2>
                 <p>L'héritage permet à une classe d'<strong>hériter des propriétés et méthodes</strong> d'une autre. C'est comme la génétique : les enfants héritent des caractéristiques de leurs parents.</p>
                 <p>Tous les animaux mangent et dorment — pas besoin de réécrire ces méthodes pour chaque animal :</p>
                 <div class="code-block"><pre><span class="cm">// Classe parente</span>
@@ -191,7 +191,7 @@ monChien.aboyer();  <span class="cm">// Spécifique à Chien</span></pre></div>
             </div>
 
             <div class="article-section">
-                <h2>4️⃣ Le Polymorphisme</h2>
+                <h2>Le Polymorphisme</h2>
                 <p>Le polymorphisme signifie <strong>"plusieurs formes"</strong>. Une même méthode peut se comporter différemment selon l'objet qui l'appelle.</p>
                 <p>Imaginez une interface musicale — tous les instruments jouent, mais chacun sonne différemment :</p>
                 <div class="code-block"><pre><span class="kw">public abstract class</span> <span class="cl">Instrument</span> {
@@ -200,13 +200,13 @@ monChien.aboyer();  <span class="cm">// Spécifique à Chien</span></pre></div>
 
 <span class="kw">public class</span> <span class="cl">Guitare</span> <span class="kw">extends</span> <span class="cl">Instrument</span> {
     <span class="kw">void</span> jouer() {
-        System.out.println(<span class="st">"Plin plin plin... 🎸"</span>);
+        System.out.println(<span class="st">"Plin plin plin... "</span>);
     }
 }
 
 <span class="kw">public class</span> <span class="cl">Piano</span> <span class="kw">extends</span> <span class="cl">Instrument</span> {
     <span class="kw">void</span> jouer() {
-        System.out.println(<span class="st">"Ding ding ding... 🎹"</span>);
+        System.out.println(<span class="st">"Ding ding ding... "</span>);
     }
 }
 
@@ -221,10 +221,10 @@ i2.jouer(); <span class="cm">// Ding ding ding...</span></pre></div>
             <div class="article-section">
                 <h2>Récapitulatif — Les 4 piliers</h2>
                 <div class="concept-grid">
-                    <div class="concept-card"><h4>📦 Classe / Objet</h4><p>La classe est le moule, l'objet est l'instance. Regroupez données et comportements ensemble.</p></div>
-                    <div class="concept-card"><h4>🔒 Encapsulation</h4><p>Cachez les détails internes. Utilisez <code>private</code> et exposez des méthodes publiques contrôlées.</p></div>
-                    <div class="concept-card"><h4>👨‍👦 Héritage</h4><p>Une classe enfant hérite de la classe parente avec <code>extends</code>. Réutilisez et spécialisez.</p></div>
-                    <div class="concept-card"><h4>🎭 Polymorphisme</h4><p>Une même méthode, plusieurs comportements selon le type d'objet. Puissant et flexible.</p></div>
+                    <div class="concept-card"><h4>Abstraction</h4><p>La classe est le moule, l'objet est l'instance. Regroupez données et comportements ensemble.</p></div>
+                    <div class="concept-card"><h4>Encapsulation</h4><p>Cachez les détails internes. Utilisez <code>private</code> et exposez des méthodes publiques contrôlées.</p></div>
+                    <div class="concept-card"><h4>‍Héritage</h4><p>Une classe enfant hérite de la classe parente avec <code>extends</code>. Réutilisez et spécialisez.</p></div>
+                    <div class="concept-card"><h4>Polymorphisme</h4><p>Une même méthode, plusieurs comportements selon le type d'objet. Puissant et flexible.</p></div>
                 </div>
             </div>
 
@@ -247,7 +247,7 @@ i2.jouer(); <span class="cm">// Ding ding ding...</span></pre></div>
     <footer class="footer">
         <div class="container footer-inner">
             <p class="footer-brand">ETHAN<span class="logo-dot">.</span></p>
-            <p class="footer-copy">&copy; 2023–2025 Ethan Lalienne · Portfolio BTS SIO · Bachelor Sup de Vinci</p>
+            <p class="footer-copy">&copy; 2023–2026 Ethan Lalienne</p>
             <a href="../index.html" class="back-top">← Accueil</a>
         </div>
     </footer>

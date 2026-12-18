@@ -1,12 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://ethn924.github.io/Portfolio/</loc><priority>1.0</priority></url>
-  <url><loc>https://ethn924.github.io/Portfolio/projets/slugflow.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/projets/compte-rendu.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/projets/bibliotheque.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/projets/ap3.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/blog/mes-premiers-pas-unity.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/blog/site-responsive-html-css-js.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/blog/application-web-php-mysql.html</loc></url>
-  <url><loc>https://ethn924.github.io/Portfolio/blog/lecons-stage.html</loc></url>
+  <url><loc>https://ethan-lalienne.pages.dev/</loc><priority>1.0</priority></url>
+  <url><loc>https://ethan-lalienne.pages.dev/projets/slugflow.html</loc></url>
+  <url><loc>https://ethan-lalienne.pages.dev/projets/compte-rendu.html</loc></url>
+  <url><loc>https://ethan-lalienne.pages.dev/projets/bibliotheque.html</loc></url>
+  <url><loc>https://ethan-lalienne.pages.dev/blog/mes-premiers-pas-unity.html</loc></url>
+  <url><loc>https://ethan-lalienne.pages.dev/blog/lecons-stage.html</loc></url>
 </urlset>
